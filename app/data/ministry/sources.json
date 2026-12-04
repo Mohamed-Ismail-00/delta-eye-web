@@ -1,0 +1,41 @@
+{
+ "built_at": "2026-12-02T00:53:27+00:00",
+ "sources": [
+  {
+   "id": "wapor_l2",
+   "name": "FAO WaPOR v3, level 2 (100 m)",
+   "layers": [
+    "L2-AETI-M",
+    "L2-NPP-M",
+    "L2-RSM-D"
+   ],
+   "first": "2018-01",
+   "last": "2026-10",
+   "last_soil": "2026-11",
+   "url": "https://data.apps.fao.org/wapor/",
+   "licence": "CC BY 4.0",
+   "citation": "FAO. WaPOR v3 database. https://data.apps.fao.org/wapor"
+  },
+  {
+   "id": "worldcover",
+   "name": "ESA WorldCover 2021 v200 (10 m), cropland class",
+   "url": "https://esa-worldcover.org/",
+   "licence": "CC BY 4.0",
+   "citation": "Zanaga, D. et al. (2022). ESA WorldCover 10 m 2021 v200. doi:10.5281/zenodo.7254221"
+  },
+  {
+   "id": "geoboundaries",
+   "name": "geoBoundaries EGY ADM1",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/EGY/ADM1/geoBoundaries-EGY-ADM1.geojson",
+   "licence": "ODbL 1.0",
+   "citation": "Runfola, D. et al. (2020) geoBoundaries. PLoS ONE 15(4): e0231866"
+  },
+  {
+   "id": "wapor_l3",
+   "name": "FAO WaPOR level 3 crop type maps (10 m): Zankalon, Sidi Ghazi",
+   "url": "https://data.apps.fao.org/wapor/",
+   "licence": "CC BY 4.0",
+   "citation": "FAO. 2026. WaPOR: Crop type mapping (Zankalon; Sidi Ghazi), Egypt, 2023-2024, 10 m."
+  }
+ ]
+}
